@@ -1,0 +1,40 @@
+# Build directories
+build/
+cmake-build-*/
+
+# IDE
+.vscode/
+.idea/
+.cache/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Byte-code files
+*.pyc
+__pycache__/
+# Operating System files
+.DS_Store  # macOS
+.cache
+.project
+# Virtual environment
+venv/
+env/
+.venv/
+# Build artifacts
+dist/
+build/
+*.egg-info/
+docs/_build/
+.coverage
+htmlcov/
+.pytest_cache/
